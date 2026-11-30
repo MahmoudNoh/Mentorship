@@ -104,11 +104,11 @@ Total records:
 
 ### 3.1 HLD Diagram
 
-![HLD Diagram](diagrams/hld_diagram.png)
+![HLD Diagram](hld_diagram.png)
 
 ### 3.2 Create Short URL Flow
 
-![Create Short URL Flow](diagrams/create_short_url_flow.png)
+![Create Short URL Flow](create_short_url_flow.png)
 
 1. The client sends a request containing the long URL.
 2. The load balancer forwards the request to an available application server.
@@ -120,7 +120,7 @@ Total records:
 
 ### 3.3 Redirect Flow
 
-![Redirect Flow](diagrams/redirect_flow.png)
+![Redirect Flow](redirect_flow.png)
 
 1. The client opens a short URL.
 2. The load balancer forwards the request to an application server.
